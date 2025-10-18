@@ -1,0 +1,138 @@
+{% extends 'base.html' %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<div class="container-fluid mt-5 p-4">
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <image src="{{url_for('static',filename='image5.jpg')}}">
+            </div>
+            <div class="carousel-item">
+                <image src="{{url_for('static',filename='image6.jpg')}}">
+            </div>
+            <div class="carousel-item">
+                <image src="{{url_for('static',filename='image7.jpg')}}">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+
+<div class="container-fluid,">
+    <div class="mt-5 p-5">
+        <p>Choosing the right flowers for her, doesn’t have to be difficult. Our floral and gifts
+            arrangements are
+            the
+            perfect birthday gift for her</p>
+    </div>
+    <div class="row g-5">
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <image src="{{url_for('static',filename='image1.jpeg')}}">
+                    <div class="card-body">
+                        <h5 class="card-title">Bursting Flavor Combo</h5>
+                        <span class="badge text-bg-success">KSH 2000</span>
+                        <span class="badge text-bg-dark">Purchase</span>
+                    </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <image src="{{url_for('static',filename='image2.jpeg')}}">
+                    <div class="card-body">
+                        <h5 class="card-title">Cuddly bundle</h5>
+                        <span class="badge text-bg-success">KSH 3000</span>
+                        <span class="badge text-bg-dark">Purchase</span>
+
+                    </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <image src="{{url_for('static',filename='image3.jpeg')}}">
+                    <div class="card-body">
+                        <h5 class="card-title">Pretty Purple</h5>
+                        <span class="badge text-bg-success">KSH 1500</span>
+                        <span class="badge text-bg-dark">Purchase</span>
+
+                    </div>
+            </div>
+        </div>
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+                <image src="{{url_for('static',filename='image4.jpeg')}}">
+                    <div class="card-body">
+                        <h5 class="card-title">Diamond deep love</h5>
+                        <span class="badge text-bg-success">KSH 1800</span>
+                        <span class="badge text-bg-dark">Purchase</span>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-secondary mt-3">
+        <div class="row">
+            <div class="col-3">
+                <h4>Our Guarantee</h4>
+                <p>
+                    Our bouquets & arrangements are all designed by expert florists.Your bouquet will be hand tied by a
+                    florist
+                    with years of experience & a passion for flowers.
+                    When we say we're different, we mean it. That includes our promise to quickly address any issue.
+                </p>
+            </div>
+            <div class="col-3">
+                <h4>Shopping Guide</h4>
+                <ol>
+                    How to Place an Order
+                    Our Google Reviews
+                    Frequently Asked Questions
+                    Our Guarantee
+                    Contact us
+                    Our Substitution Policy
+                    Security & Privacy
+                </ol>
+            </div>
+            <div class="col-3">
+                <h4>Contact Details</h4>
+                Fusion Florist
+                P.O.Box 64086-06200 Nairobi Kenya,
+                Deluxe Mall Ground floor Suite 22 on Koinange street.
+                Email: sales@flowerdelivery.co.ke
+                Cell: +254 (0) 713 777 647
+            </div>
+            <div class="col-3">
+                <h4>Follow Us</h4>
+                <a href=""><i class="fa-brands fa-twitter fa-2xl"></i></a>
+                <a href=""><i class="fa-brands fa-instagram fa-2xl"></i></a>
+                <a href=""><i class="fa-brands fa-tiktok fa-2xl"></i></a>
+                <a href=""><i class="fa-brands fa-facebook fa-2xl"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fixed-bottom">
+    <a href=""><i class="fa-brands fa-whatsapp fa-beat fa-2xl" style="color: #1b700f;"></i></a>
+</div>
+
+
+
+
+{% endblock %}
